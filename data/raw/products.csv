@@ -1,0 +1,98 @@
+StockCode,Description,Category,UnitPrice
+SKU10000,Candle Holder - Variant 1,Home Decor,3.59
+SKU10001,Candle Holder - Variant 2,Home Decor,24.46
+SKU10002,Picture Frame - Variant 1,Home Decor,13.15
+SKU10003,Picture Frame - Variant 2,Home Decor,10.06
+SKU10004,Picture Frame - Variant 3,Home Decor,63.35
+SKU10005,Vase - Variant 1,Home Decor,50.81
+SKU10006,Vase - Variant 2,Home Decor,4.15
+SKU10007,Wall Art - Variant 1,Home Decor,19.76
+SKU10008,Wall Art - Variant 2,Home Decor,43.7
+SKU10009,Cushion Cover - Variant 1,Home Decor,48.36
+SKU10010,Cushion Cover - Variant 2,Home Decor,61.29
+SKU10011,Mug - Variant 1,Kitchenware,19.91
+SKU10012,Mug - Variant 2,Kitchenware,50.7
+SKU10013,Mug - Variant 3,Kitchenware,69.09
+SKU10014,Mug - Variant 4,Kitchenware,2.04
+SKU10015,Mug - Variant 5,Kitchenware,68.79
+SKU10016,Plate Set - Variant 1,Kitchenware,29.91
+SKU10017,Plate Set - Variant 2,Kitchenware,14.48
+SKU10018,Plate Set - Variant 3,Kitchenware,81.43
+SKU10019,Plate Set - Variant 4,Kitchenware,29.61
+SKU10020,Plate Set - Variant 5,Kitchenware,9.24
+SKU10021,Bowl - Variant 1,Kitchenware,31.47
+SKU10022,Bowl - Variant 2,Kitchenware,30.22
+SKU10023,Cutlery Set - Variant 1,Kitchenware,68.9
+SKU10024,Cutlery Set - Variant 2,Kitchenware,62.43
+SKU10025,Cutlery Set - Variant 3,Kitchenware,46.28
+SKU10026,Cutlery Set - Variant 4,Kitchenware,82.76
+SKU10027,Tea Pot - Variant 1,Kitchenware,8.08
+SKU10028,Tea Pot - Variant 2,Kitchenware,25.98
+SKU10029,Tea Pot - Variant 3,Kitchenware,53.99
+SKU10030,Tea Pot - Variant 4,Kitchenware,75.44
+SKU10031,Tea Pot - Variant 5,Kitchenware,31.7
+SKU10032,Gift Box - Variant 1,Gift Items,60.33
+SKU10033,Gift Box - Variant 2,Gift Items,5.33
+SKU10034,Gift Box - Variant 3,Gift Items,20.53
+SKU10035,Gift Bag - Variant 1,Gift Items,83.77
+SKU10036,Gift Bag - Variant 2,Gift Items,72.92
+SKU10037,Gift Bag - Variant 3,Gift Items,73.85
+SKU10038,Gift Bag - Variant 4,Gift Items,33.24
+SKU10039,Greeting Card - Variant 1,Gift Items,54.58
+SKU10040,Greeting Card - Variant 2,Gift Items,31.96
+SKU10041,Greeting Card - Variant 3,Gift Items,32.41
+SKU10042,Greeting Card - Variant 4,Gift Items,18.99
+SKU10043,Greeting Card - Variant 5,Gift Items,23.79
+SKU10044,Gift Wrap - Variant 1,Gift Items,52.36
+SKU10045,Gift Wrap - Variant 2,Gift Items,15.79
+SKU10046,Gift Tag - Variant 1,Gift Items,15.14
+SKU10047,Gift Tag - Variant 2,Gift Items,33.18
+SKU10048,Gift Tag - Variant 3,Gift Items,84.13
+SKU10049,Notebook - Variant 1,Stationery,58.67
+SKU10050,Notebook - Variant 2,Stationery,71.88
+SKU10051,Notebook - Variant 3,Stationery,66.3
+SKU10052,Pen Set - Variant 1,Stationery,70.12
+SKU10053,Pen Set - Variant 2,Stationery,68.72
+SKU10054,Pen Set - Variant 3,Stationery,35.0
+SKU10055,Diary - Variant 1,Stationery,19.12
+SKU10056,Diary - Variant 2,Stationery,80.23
+SKU10057,Calendar - Variant 1,Stationery,19.25
+SKU10058,Calendar - Variant 2,Stationery,43.19
+SKU10059,Calendar - Variant 3,Stationery,75.37
+SKU10060,Calendar - Variant 4,Stationery,55.18
+SKU10061,Bookmark - Variant 1,Stationery,23.62
+SKU10062,Bookmark - Variant 2,Stationery,22.09
+SKU10063,Bookmark - Variant 3,Stationery,48.37
+SKU10064,Teddy Bear - Variant 1,Toys,63.88
+SKU10065,Teddy Bear - Variant 2,Toys,37.27
+SKU10066,Teddy Bear - Variant 3,Toys,50.22
+SKU10067,Teddy Bear - Variant 4,Toys,31.73
+SKU10068,Puzzle - Variant 1,Toys,44.05
+SKU10069,Puzzle - Variant 2,Toys,9.09
+SKU10070,Puzzle - Variant 3,Toys,5.43
+SKU10071,Board Game - Variant 1,Toys,14.26
+SKU10072,Board Game - Variant 2,Toys,14.86
+SKU10073,Toy Car - Variant 1,Toys,51.3
+SKU10074,Toy Car - Variant 2,Toys,33.63
+SKU10075,Toy Car - Variant 3,Toys,51.26
+SKU10076,Toy Car - Variant 4,Toys,40.58
+SKU10077,Toy Car - Variant 5,Toys,22.49
+SKU10078,Doll - Variant 1,Toys,58.3
+SKU10079,Doll - Variant 2,Toys,11.07
+SKU10080,Keychain - Variant 1,Accessories,65.68
+SKU10081,Keychain - Variant 2,Accessories,29.9
+SKU10082,Keychain - Variant 3,Accessories,26.01
+SKU10083,Keychain - Variant 4,Accessories,14.71
+SKU10084,Wallet - Variant 1,Accessories,81.14
+SKU10085,Wallet - Variant 2,Accessories,74.63
+SKU10086,Watch - Variant 1,Accessories,82.65
+SKU10087,Watch - Variant 2,Accessories,65.12
+SKU10088,Watch - Variant 3,Accessories,43.89
+SKU10089,Watch - Variant 4,Accessories,10.39
+SKU10090,Bag - Variant 1,Accessories,71.78
+SKU10091,Bag - Variant 2,Accessories,43.89
+SKU10092,Bag - Variant 3,Accessories,18.11
+SKU10093,Bag - Variant 4,Accessories,32.72
+SKU10094,Scarf - Variant 1,Accessories,46.54
+SKU10095,Scarf - Variant 2,Accessories,66.52
+SKU10096,Scarf - Variant 3,Accessories,45.78

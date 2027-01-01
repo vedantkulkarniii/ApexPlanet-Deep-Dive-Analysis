@@ -1,0 +1,6 @@
+KPI,Value,Unit,Formula,Interpretation
+Total Revenue,"4,153,318.75",USD,Σ(Quantity × Unit Price),"Total revenue of $4,153,318.75 with monthly average of $188,787.22"
+Average Order Value,422.86,USD,Total Revenue / Number of Orders,"Average order value of $422.86, indicating typical customer basket size"
+Customer Retention Rate,100.00,Percentage,(Repeat Customers / Total Customers) × 100,"100.00% of customers make repeat purchases, showing strong customer loyalty"
+Customer Lifetime Value,"8,306.64",USD,Σ(Customer Revenue) / Number of Customers,"Average customer lifetime value of $8,306.64 with high variance indicating diverse customer segments"
+Profit Margin,40.00,Percentage,((Revenue - COGS) / Revenue) × 100,Estimated profit margin of 40.00% based on industry standards for gift retail

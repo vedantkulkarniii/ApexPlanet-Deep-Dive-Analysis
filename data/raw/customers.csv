@@ -1,0 +1,501 @@
+CustomerID,Country,Segment,JoinDate
+12000,United Kingdom,VIP,2023-01-05
+12001,United Kingdom,VIP,2023-03-20
+12002,United Kingdom,Regular,2023-05-26
+12003,United Kingdom,Occasional,2023-05-05
+12004,Portugal,Occasional,2023-05-17
+12005,United Kingdom,Occasional,2023-05-02
+12006,United Kingdom,Occasional,2023-05-16
+12007,United Kingdom,Occasional,2023-02-24
+12008,Germany,Occasional,2023-06-26
+12009,United Kingdom,Regular,2023-06-21
+12010,United Kingdom,Regular,2023-05-13
+12011,United Kingdom,Regular,2023-01-17
+12012,United Kingdom,Regular,2023-02-28
+12013,United Kingdom,Regular,2023-06-11
+12014,United Kingdom,VIP,2023-01-09
+12015,United Kingdom,Occasional,2023-03-02
+12016,United Kingdom,Regular,2023-05-19
+12017,Belgium,VIP,2023-05-27
+12018,United Kingdom,Regular,2023-05-02
+12019,United Kingdom,Occasional,2023-01-25
+12020,United Kingdom,Occasional,2023-04-16
+12021,Germany,Regular,2023-06-22
+12022,United Kingdom,Occasional,2023-01-16
+12023,United Kingdom,Regular,2023-01-28
+12024,United Kingdom,Regular,2023-04-25
+12025,United Kingdom,VIP,2023-04-29
+12026,Belgium,Regular,2023-04-24
+12027,Spain,Occasional,2023-01-26
+12028,Austria,VIP,2023-01-04
+12029,Belgium,Occasional,2023-03-02
+12030,United Kingdom,Regular,2023-02-24
+12031,Netherlands,Occasional,2023-02-12
+12032,Portugal,Regular,2023-03-09
+12033,France,Occasional,2023-03-15
+12034,Switzerland,Regular,2023-05-23
+12035,United Kingdom,Occasional,2023-02-18
+12036,Switzerland,Regular,2023-05-29
+12037,United Kingdom,Occasional,2023-03-22
+12038,United Kingdom,VIP,2023-05-09
+12039,United Kingdom,Occasional,2023-01-15
+12040,United Kingdom,Occasional,2023-02-17
+12041,United Kingdom,VIP,2023-03-02
+12042,Belgium,Regular,2023-05-26
+12043,United Kingdom,Regular,2023-06-08
+12044,United Kingdom,VIP,2023-05-25
+12045,Belgium,Regular,2023-02-22
+12046,United Kingdom,Occasional,2023-03-09
+12047,United Kingdom,Regular,2023-03-18
+12048,Belgium,Regular,2023-01-19
+12049,United Kingdom,VIP,2023-05-25
+12050,United Kingdom,Occasional,2023-02-24
+12051,United Kingdom,Regular,2023-03-31
+12052,Spain,Occasional,2023-04-05
+12053,United Kingdom,Regular,2023-05-20
+12054,United Kingdom,Occasional,2023-06-17
+12055,United Kingdom,Regular,2023-05-22
+12056,United Kingdom,Regular,2023-02-04
+12057,Spain,Regular,2023-05-22
+12058,United Kingdom,Regular,2023-02-23
+12059,United Kingdom,Occasional,2023-06-12
+12060,United Kingdom,Occasional,2023-03-06
+12061,France,Occasional,2023-01-24
+12062,France,Regular,2023-01-12
+12063,Germany,VIP,2023-06-13
+12064,United Kingdom,Occasional,2023-04-24
+12065,United Kingdom,Regular,2023-01-03
+12066,Belgium,VIP,2023-06-26
+12067,United Kingdom,Occasional,2023-04-05
+12068,United Kingdom,Regular,2023-02-02
+12069,United Kingdom,VIP,2023-01-11
+12070,United Kingdom,Occasional,2023-03-05
+12071,United Kingdom,Occasional,2023-05-24
+12072,United Kingdom,Occasional,2023-06-08
+12073,Belgium,Occasional,2023-03-02
+12074,Portugal,Occasional,2023-02-15
+12075,United Kingdom,Occasional,2023-03-27
+12076,United Kingdom,Occasional,2023-06-21
+12077,France,Occasional,2023-03-10
+12078,Germany,Regular,2023-04-08
+12079,Spain,Occasional,2023-02-26
+12080,Netherlands,Regular,2023-03-31
+12081,France,Regular,2023-02-28
+12082,United Kingdom,Regular,2023-04-13
+12083,Spain,Regular,2023-03-13
+12084,United Kingdom,Regular,2023-06-23
+12085,United Kingdom,Occasional,2023-01-08
+12086,Portugal,VIP,2023-02-15
+12087,Portugal,Regular,2023-01-10
+12088,United Kingdom,VIP,2023-03-22
+12089,Portugal,Regular,2023-01-30
+12090,United Kingdom,Regular,2023-03-07
+12091,United Kingdom,VIP,2023-05-14
+12092,United Kingdom,Occasional,2023-06-21
+12093,United Kingdom,Regular,2023-06-20
+12094,United Kingdom,Occasional,2023-06-19
+12095,Germany,Occasional,2023-03-18
+12096,United Kingdom,Regular,2023-03-25
+12097,United Kingdom,Regular,2023-02-02
+12098,United Kingdom,Regular,2023-04-08
+12099,Netherlands,Occasional,2023-06-07
+12100,United Kingdom,Regular,2023-01-01
+12101,United Kingdom,Regular,2023-05-29
+12102,United Kingdom,Regular,2023-04-24
+12103,United Kingdom,Regular,2023-05-02
+12104,Switzerland,Occasional,2023-02-13
+12105,United Kingdom,Occasional,2023-06-19
+12106,United Kingdom,Regular,2023-03-02
+12107,United Kingdom,Occasional,2023-02-20
+12108,United Kingdom,VIP,2023-05-02
+12109,Germany,Regular,2023-04-27
+12110,United Kingdom,Regular,2023-02-19
+12111,United Kingdom,Occasional,2023-04-13
+12112,United Kingdom,Regular,2023-01-02
+12113,Spain,Occasional,2023-01-28
+12114,United Kingdom,Occasional,2023-06-28
+12115,United Kingdom,Regular,2023-03-05
+12116,United Kingdom,Occasional,2023-02-04
+12117,United Kingdom,Occasional,2023-05-24
+12118,Switzerland,Regular,2023-04-24
+12119,Germany,Regular,2023-05-10
+12120,Netherlands,Regular,2023-04-25
+12121,Germany,Occasional,2023-05-02
+12122,Germany,Regular,2023-06-13
+12123,Germany,Regular,2023-05-05
+12124,United Kingdom,Regular,2023-01-20
+12125,United Kingdom,Occasional,2023-03-27
+12126,United Kingdom,Regular,2023-02-05
+12127,United Kingdom,Regular,2023-02-09
+12128,United Kingdom,Occasional,2023-04-15
+12129,United Kingdom,Regular,2023-01-16
+12130,United Kingdom,Regular,2023-05-30
+12131,United Kingdom,Occasional,2023-05-28
+12132,United Kingdom,Regular,2023-04-01
+12133,United Kingdom,Regular,2023-04-18
+12134,Germany,Regular,2023-06-04
+12135,United Kingdom,Occasional,2023-03-11
+12136,United Kingdom,Regular,2023-03-28
+12137,France,Occasional,2023-02-12
+12138,Netherlands,Occasional,2023-06-09
+12139,Netherlands,Regular,2023-06-01
+12140,United Kingdom,Regular,2023-06-14
+12141,Spain,Regular,2023-02-16
+12142,United Kingdom,VIP,2023-02-24
+12143,United Kingdom,Regular,2023-04-08
+12144,Switzerland,Regular,2023-04-18
+12145,United Kingdom,Regular,2023-01-05
+12146,United Kingdom,Occasional,2023-03-31
+12147,United Kingdom,Regular,2023-06-16
+12148,United Kingdom,VIP,2023-03-05
+12149,United Kingdom,Regular,2023-02-09
+12150,United Kingdom,Regular,2023-01-30
+12151,United Kingdom,Regular,2023-06-29
+12152,United Kingdom,Regular,2023-06-05
+12153,Germany,Regular,2023-01-30
+12154,United Kingdom,Occasional,2023-03-21
+12155,United Kingdom,VIP,2023-03-21
+12156,Netherlands,Regular,2023-04-07
+12157,Germany,Regular,2023-01-20
+12158,France,Regular,2023-03-04
+12159,Germany,VIP,2023-06-25
+12160,United Kingdom,Regular,2023-05-25
+12161,United Kingdom,Occasional,2023-04-20
+12162,United Kingdom,Occasional,2023-06-15
+12163,France,Regular,2023-05-06
+12164,Switzerland,VIP,2023-06-12
+12165,United Kingdom,Occasional,2023-02-09
+12166,Germany,Regular,2023-06-16
+12167,France,Regular,2023-05-18
+12168,United Kingdom,Occasional,2023-06-01
+12169,Spain,Regular,2023-01-23
+12170,United Kingdom,Regular,2023-04-29
+12171,United Kingdom,Regular,2023-03-28
+12172,Spain,VIP,2023-02-16
+12173,United Kingdom,Regular,2023-03-08
+12174,Spain,Regular,2023-06-29
+12175,United Kingdom,Occasional,2023-05-13
+12176,United Kingdom,Occasional,2023-04-15
+12177,Germany,Regular,2023-06-26
+12178,Germany,Regular,2023-04-25
+12179,United Kingdom,Occasional,2023-02-26
+12180,United Kingdom,Regular,2023-06-19
+12181,United Kingdom,Regular,2023-05-16
+12182,Austria,Regular,2023-05-21
+12183,Germany,Regular,2023-03-11
+12184,United Kingdom,Regular,2023-02-19
+12185,Germany,Regular,2023-06-26
+12186,United Kingdom,Regular,2023-05-04
+12187,United Kingdom,Regular,2023-05-15
+12188,Portugal,Regular,2023-02-19
+12189,United Kingdom,Regular,2023-03-19
+12190,United Kingdom,VIP,2023-03-12
+12191,United Kingdom,VIP,2023-03-16
+12192,United Kingdom,Occasional,2023-05-06
+12193,United Kingdom,VIP,2023-03-14
+12194,United Kingdom,Regular,2023-02-17
+12195,United Kingdom,Occasional,2023-05-03
+12196,United Kingdom,VIP,2023-05-06
+12197,United Kingdom,VIP,2023-01-14
+12198,France,Regular,2023-03-19
+12199,United Kingdom,VIP,2023-05-23
+12200,United Kingdom,Occasional,2023-06-08
+12201,United Kingdom,Regular,2023-04-26
+12202,United Kingdom,Occasional,2023-05-31
+12203,United Kingdom,Occasional,2023-06-08
+12204,Switzerland,VIP,2023-01-26
+12205,United Kingdom,Occasional,2023-02-24
+12206,United Kingdom,Regular,2023-03-03
+12207,United Kingdom,Regular,2023-01-01
+12208,United Kingdom,Regular,2023-05-01
+12209,United Kingdom,Regular,2023-06-30
+12210,Spain,Regular,2023-01-19
+12211,Belgium,Occasional,2023-06-10
+12212,France,Regular,2023-02-20
+12213,United Kingdom,Regular,2023-06-15
+12214,United Kingdom,VIP,2023-02-06
+12215,United Kingdom,VIP,2023-03-20
+12216,France,Regular,2023-03-15
+12217,United Kingdom,Regular,2023-03-19
+12218,Belgium,Occasional,2023-05-09
+12219,United Kingdom,Regular,2023-06-03
+12220,United Kingdom,VIP,2023-03-24
+12221,United Kingdom,Regular,2023-02-28
+12222,France,Occasional,2023-05-28
+12223,United Kingdom,Regular,2023-06-22
+12224,United Kingdom,Occasional,2023-02-14
+12225,United Kingdom,Regular,2023-03-13
+12226,United Kingdom,Regular,2023-06-12
+12227,Switzerland,Occasional,2023-05-01
+12228,United Kingdom,Regular,2023-06-21
+12229,United Kingdom,VIP,2023-04-16
+12230,United Kingdom,Occasional,2023-04-13
+12231,United Kingdom,Occasional,2023-04-27
+12232,United Kingdom,VIP,2023-01-30
+12233,United Kingdom,Occasional,2023-05-12
+12234,United Kingdom,Occasional,2023-05-19
+12235,United Kingdom,Regular,2023-05-13
+12236,Germany,Regular,2023-06-10
+12237,United Kingdom,Regular,2023-03-10
+12238,Belgium,Regular,2023-04-23
+12239,United Kingdom,Occasional,2023-01-08
+12240,United Kingdom,Occasional,2023-03-03
+12241,United Kingdom,Occasional,2023-01-04
+12242,United Kingdom,Regular,2023-01-30
+12243,United Kingdom,Regular,2023-02-09
+12244,Germany,Regular,2023-05-11
+12245,United Kingdom,Occasional,2023-05-04
+12246,United Kingdom,Occasional,2023-05-22
+12247,United Kingdom,VIP,2023-06-03
+12248,Spain,Regular,2023-01-18
+12249,France,Regular,2023-04-17
+12250,France,Regular,2023-03-10
+12251,United Kingdom,Occasional,2023-03-18
+12252,United Kingdom,Occasional,2023-06-18
+12253,United Kingdom,Regular,2023-05-18
+12254,United Kingdom,Regular,2023-05-20
+12255,Belgium,Regular,2023-02-18
+12256,United Kingdom,Occasional,2023-04-09
+12257,Germany,Regular,2023-01-12
+12258,United Kingdom,Regular,2023-04-08
+12259,United Kingdom,Regular,2023-06-16
+12260,United Kingdom,Occasional,2023-01-10
+12261,Switzerland,VIP,2023-03-26
+12262,Spain,Occasional,2023-04-23
+12263,Netherlands,VIP,2023-01-04
+12264,United Kingdom,Occasional,2023-06-17
+12265,United Kingdom,Occasional,2023-03-09
+12266,United Kingdom,Regular,2023-06-16
+12267,United Kingdom,VIP,2023-06-22
+12268,United Kingdom,Occasional,2023-03-23
+12269,Spain,Regular,2023-05-05
+12270,United Kingdom,Occasional,2023-01-18
+12271,United Kingdom,Regular,2023-03-15
+12272,Germany,Occasional,2023-04-22
+12273,Germany,Occasional,2023-06-30
+12274,United Kingdom,Occasional,2023-06-27
+12275,United Kingdom,Regular,2023-03-25
+12276,United Kingdom,Occasional,2023-04-06
+12277,United Kingdom,Regular,2023-04-16
+12278,France,Regular,2023-02-13
+12279,United Kingdom,Regular,2023-04-08
+12280,United Kingdom,Regular,2023-05-30
+12281,United Kingdom,VIP,2023-03-07
+12282,United Kingdom,Regular,2023-04-30
+12283,United Kingdom,Occasional,2023-02-10
+12284,Belgium,VIP,2023-05-31
+12285,Switzerland,Regular,2023-06-26
+12286,France,Regular,2023-02-20
+12287,Spain,Occasional,2023-01-28
+12288,United Kingdom,Regular,2023-05-28
+12289,United Kingdom,Regular,2023-01-06
+12290,United Kingdom,Occasional,2023-03-12
+12291,Spain,VIP,2023-01-13
+12292,Germany,Occasional,2023-03-15
+12293,United Kingdom,Occasional,2023-04-01
+12294,United Kingdom,Regular,2023-03-06
+12295,Germany,Occasional,2023-06-18
+12296,United Kingdom,Occasional,2023-01-25
+12297,United Kingdom,Occasional,2023-03-21
+12298,United Kingdom,Occasional,2023-04-04
+12299,United Kingdom,Occasional,2023-03-17
+12300,United Kingdom,Regular,2023-02-21
+12301,United Kingdom,VIP,2023-04-04
+12302,Netherlands,Regular,2023-02-12
+12303,France,Regular,2023-05-04
+12304,United Kingdom,Occasional,2023-03-28
+12305,United Kingdom,Occasional,2023-01-20
+12306,Switzerland,VIP,2023-06-23
+12307,Portugal,Occasional,2023-05-23
+12308,France,Regular,2023-01-04
+12309,United Kingdom,Regular,2023-04-05
+12310,United Kingdom,Occasional,2023-05-30
+12311,United Kingdom,Regular,2023-04-06
+12312,United Kingdom,VIP,2023-01-07
+12313,Belgium,Regular,2023-03-25
+12314,United Kingdom,Occasional,2023-01-17
+12315,United Kingdom,Regular,2023-06-29
+12316,United Kingdom,Regular,2023-02-05
+12317,United Kingdom,VIP,2023-05-07
+12318,United Kingdom,VIP,2023-05-18
+12319,United Kingdom,VIP,2023-06-21
+12320,United Kingdom,Occasional,2023-05-19
+12321,Germany,Regular,2023-02-09
+12322,United Kingdom,Occasional,2023-05-06
+12323,Belgium,Regular,2023-03-13
+12324,United Kingdom,VIP,2023-04-24
+12325,United Kingdom,Regular,2023-04-03
+12326,United Kingdom,VIP,2023-05-20
+12327,United Kingdom,Occasional,2023-01-16
+12328,United Kingdom,Regular,2023-02-01
+12329,France,Occasional,2023-01-24
+12330,United Kingdom,Occasional,2023-06-02
+12331,United Kingdom,Occasional,2023-03-27
+12332,United Kingdom,Regular,2023-05-25
+12333,France,Regular,2023-05-22
+12334,United Kingdom,Regular,2023-03-01
+12335,United Kingdom,Regular,2023-06-02
+12336,Spain,VIP,2023-02-07
+12337,United Kingdom,Occasional,2023-02-14
+12338,Spain,VIP,2023-02-03
+12339,France,VIP,2023-03-02
+12340,United Kingdom,Regular,2023-03-09
+12341,Germany,VIP,2023-05-15
+12342,United Kingdom,VIP,2023-04-25
+12343,United Kingdom,Occasional,2023-01-28
+12344,United Kingdom,Regular,2023-06-07
+12345,France,VIP,2023-06-18
+12346,United Kingdom,Regular,2023-01-08
+12347,United Kingdom,VIP,2023-04-13
+12348,United Kingdom,Regular,2023-04-24
+12349,United Kingdom,VIP,2023-06-05
+12350,United Kingdom,VIP,2023-06-09
+12351,United Kingdom,Regular,2023-03-25
+12352,United Kingdom,Regular,2023-03-17
+12353,United Kingdom,Regular,2023-01-26
+12354,United Kingdom,Occasional,2023-06-17
+12355,Germany,Occasional,2023-02-25
+12356,Spain,Regular,2023-04-16
+12357,United Kingdom,Regular,2023-04-17
+12358,United Kingdom,Occasional,2023-03-22
+12359,United Kingdom,Occasional,2023-02-09
+12360,United Kingdom,Occasional,2023-01-24
+12361,United Kingdom,Occasional,2023-01-25
+12362,United Kingdom,Occasional,2023-02-03
+12363,United Kingdom,Regular,2023-05-24
+12364,United Kingdom,Regular,2023-04-16
+12365,United Kingdom,Regular,2023-04-19
+12366,Germany,Occasional,2023-03-15
+12367,United Kingdom,Regular,2023-05-28
+12368,United Kingdom,Regular,2023-05-04
+12369,United Kingdom,Regular,2023-05-23
+12370,Germany,Regular,2023-05-27
+12371,United Kingdom,Regular,2023-05-24
+12372,France,Occasional,2023-06-07
+12373,United Kingdom,Occasional,2023-06-05
+12374,France,Occasional,2023-03-10
+12375,United Kingdom,VIP,2023-03-21
+12376,United Kingdom,Occasional,2023-02-16
+12377,United Kingdom,Occasional,2023-04-13
+12378,Germany,VIP,2023-01-08
+12379,United Kingdom,VIP,2023-04-07
+12380,United Kingdom,Regular,2023-04-05
+12381,United Kingdom,Regular,2023-05-26
+12382,Spain,Regular,2023-02-09
+12383,United Kingdom,Regular,2023-06-22
+12384,United Kingdom,VIP,2023-04-19
+12385,United Kingdom,Regular,2023-03-11
+12386,United Kingdom,Regular,2023-03-30
+12387,United Kingdom,Regular,2023-06-23
+12388,United Kingdom,Regular,2023-03-20
+12389,United Kingdom,VIP,2023-06-03
+12390,United Kingdom,VIP,2023-02-24
+12391,Germany,Occasional,2023-03-16
+12392,United Kingdom,Regular,2023-04-21
+12393,United Kingdom,Regular,2023-06-30
+12394,United Kingdom,Regular,2023-06-21
+12395,United Kingdom,Occasional,2023-01-11
+12396,United Kingdom,Regular,2023-01-20
+12397,United Kingdom,Occasional,2023-05-27
+12398,United Kingdom,Regular,2023-03-16
+12399,United Kingdom,VIP,2023-03-25
+12400,Belgium,Regular,2023-04-28
+12401,Netherlands,Occasional,2023-01-23
+12402,United Kingdom,Regular,2023-04-22
+12403,United Kingdom,Regular,2023-04-12
+12404,Germany,Occasional,2023-02-26
+12405,United Kingdom,Regular,2023-05-11
+12406,United Kingdom,Regular,2023-02-19
+12407,United Kingdom,Occasional,2023-06-15
+12408,United Kingdom,Occasional,2023-02-07
+12409,United Kingdom,Regular,2023-02-09
+12410,United Kingdom,Occasional,2023-02-15
+12411,United Kingdom,Occasional,2023-04-29
+12412,Germany,Occasional,2023-04-25
+12413,Spain,Occasional,2023-06-14
+12414,United Kingdom,Regular,2023-06-10
+12415,United Kingdom,Regular,2023-05-01
+12416,United Kingdom,Regular,2023-03-12
+12417,United Kingdom,Regular,2023-01-19
+12418,United Kingdom,Regular,2023-01-15
+12419,United Kingdom,Regular,2023-06-15
+12420,Spain,Occasional,2023-06-07
+12421,United Kingdom,Regular,2023-05-29
+12422,France,Regular,2023-01-11
+12423,France,Regular,2023-06-16
+12424,United Kingdom,Regular,2023-05-09
+12425,United Kingdom,Regular,2023-01-27
+12426,France,Occasional,2023-01-22
+12427,United Kingdom,Regular,2023-03-05
+12428,Austria,Occasional,2023-05-15
+12429,United Kingdom,Regular,2023-04-06
+12430,United Kingdom,Occasional,2023-03-28
+12431,United Kingdom,Occasional,2023-06-11
+12432,United Kingdom,Regular,2023-01-25
+12433,United Kingdom,Regular,2023-03-06
+12434,United Kingdom,Occasional,2023-06-04
+12435,United Kingdom,Occasional,2023-05-30
+12436,Netherlands,Occasional,2023-03-21
+12437,United Kingdom,Occasional,2023-04-11
+12438,Germany,VIP,2023-01-22
+12439,United Kingdom,Regular,2023-03-26
+12440,United Kingdom,Occasional,2023-06-25
+12441,United Kingdom,Occasional,2023-06-21
+12442,United Kingdom,Regular,2023-04-03
+12443,Switzerland,Regular,2023-03-29
+12444,United Kingdom,Occasional,2023-02-27
+12445,United Kingdom,Occasional,2023-03-17
+12446,United Kingdom,Occasional,2023-05-19
+12447,Spain,Occasional,2023-01-10
+12448,Spain,Occasional,2023-06-08
+12449,United Kingdom,VIP,2023-02-11
+12450,United Kingdom,Regular,2023-06-09
+12451,United Kingdom,Occasional,2023-04-23
+12452,United Kingdom,VIP,2023-03-02
+12453,United Kingdom,Occasional,2023-04-25
+12454,United Kingdom,Regular,2023-05-01
+12455,United Kingdom,Occasional,2023-06-23
+12456,Portugal,Occasional,2023-04-29
+12457,Germany,Occasional,2023-05-09
+12458,Switzerland,Regular,2023-02-21
+12459,United Kingdom,Occasional,2023-03-06
+12460,United Kingdom,VIP,2023-04-06
+12461,United Kingdom,Regular,2023-05-13
+12462,United Kingdom,Occasional,2023-02-11
+12463,Netherlands,Regular,2023-02-07
+12464,United Kingdom,Occasional,2023-02-26
+12465,Spain,Occasional,2023-01-07
+12466,United Kingdom,Regular,2023-04-06
+12467,Austria,Regular,2023-04-06
+12468,United Kingdom,Regular,2023-01-26
+12469,United Kingdom,Occasional,2023-02-07
+12470,United Kingdom,VIP,2023-05-01
+12471,United Kingdom,Occasional,2023-06-30
+12472,United Kingdom,Regular,2023-01-21
+12473,United Kingdom,VIP,2023-02-08
+12474,Germany,Regular,2023-05-16
+12475,Germany,Regular,2023-03-02
+12476,United Kingdom,Regular,2023-04-18
+12477,United Kingdom,Regular,2023-01-17
+12478,Netherlands,VIP,2023-06-02
+12479,United Kingdom,Regular,2023-05-28
+12480,United Kingdom,Regular,2023-04-20
+12481,United Kingdom,VIP,2023-05-27
+12482,United Kingdom,Regular,2023-01-22
+12483,United Kingdom,Regular,2023-05-15
+12484,France,Regular,2023-05-10
+12485,United Kingdom,Regular,2023-05-01
+12486,United Kingdom,VIP,2023-04-06
+12487,United Kingdom,Regular,2023-01-18
+12488,Germany,Regular,2023-06-10
+12489,United Kingdom,VIP,2023-03-27
+12490,United Kingdom,VIP,2023-03-28
+12491,United Kingdom,Occasional,2023-06-25
+12492,United Kingdom,Regular,2023-06-11
+12493,United Kingdom,Regular,2023-04-28
+12494,United Kingdom,VIP,2023-02-21
+12495,United Kingdom,Occasional,2023-03-21
+12496,Portugal,Regular,2023-05-20
+12497,United Kingdom,Regular,2023-06-15
+12498,United Kingdom,Regular,2023-01-13
+12499,United Kingdom,Occasional,2023-02-01
